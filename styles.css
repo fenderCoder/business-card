@@ -1,0 +1,55 @@
+:root {
+--mindaro: #d9ed92ff;
+--light-green: #b5e48cff;
+--light-green-2: #99d98cff;
+--emerald: #76c893ff;
+--keppel: #52b69aff;
+--verdigris: #34a0a4ff;
+--bondi-blue: #168aadff;
+--cerulean: #1a759fff;
+--lapis-lazuli: #1e6091ff;
+--indigo-dye: #184e77ff;
+--clear-blue: #caf0f8ff;
+--cloudy-sky: #f1faeeff;
+--rich-black: #000814ff;
+--oxford-blue: #001d3dff;
+--yale-blue: #003566ff;
+--mikado-yellow: #ffc300ff;
+--gold: #ffd60aff;
+}
+
+body {
+    margin: 20px;
+}
+
+.profile-pic {
+    border-radius: 50%;
+    width: 150px;
+    object-fit: cover;
+}
+
+.card {
+    width: 450px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: #edf0f7;
+    background: #172f6b;
+    border-bottom: 6px solid #d6eda6;
+    font-family: Helvetica, Arial, sans-serif;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+/* Utility classes
+.dash-boarder {
+    border: 2px dotted blue;
+} */
